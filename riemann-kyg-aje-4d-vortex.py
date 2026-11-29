@@ -10,6 +10,7 @@ Author:  KYG
 Email:   aijungeum@gmail.com
 Website: https://aijungeum.com
 Date:    2026-11-27
+License: MIT License (Copyright (c) 2026 KYG)
 
 Description:
   - Maps 2-byte prime numbers (0 ~ 65,535) to 16-bit AiJungEum PUA glyphs.
